@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LyFa Refresh Cafe - Grand Menu</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;700&family=Moul&display=swap');
+
+        :root {
+            --primary-bg: #121212; /* ខ្មៅប្រណីត */
+            --accent-gold: #d4af37; /* ពណ៌មាស */
+            --refresh-green: #2ecc71; /* ពណ៌បៃតងស្រស់ */
+            --text-white: #ffffff;
+            --card-bg: #1e1e1e;
+        }
+
+        body {
+            font-family: 'Kantumruy Pro', sans-serif;
+            background-color: var(--primary-bg);
+            color: var(--text-white);
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        /* --- Header Section --- */
+        .menu-header {
+            text-align: center;
+            margin-bottom: 60px;
+            border: 4px solid var(--accent-gold);
+            padding: 30px;
+            border-radius: 20px;
+            background: linear-gradient(145deg, #1a1a1a, #222);
+        }
+
+        .brand-name {
+            font-family: 'Moul', serif;
+            color: var(--accent-gold);
+            font-size: 4.5rem;
+            margin: 0;
+            text-transform: uppercase;
+        }
+
+        .brand-tagline {
+            font-size: 1.8rem;
+            color: var(--refresh-green);
+            letter-spacing: 4px;
+            margin-top: 10px;
+        }
+
+        /* --- Grid Layout --- */
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+        }
+
+        /* --- Category Card --- */
+        .category-card {
+            background: var(--card-bg);
+            border-radius: 25px;
+            padding: 25px;
+            border-left: 8px solid var(--accent-gold);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .category-title {
+            font-family: 'Moul', serif;
+            color: var(--accent-gold);
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+            padding-bottom: 10px;
+        }
+
+        /* --- Menu List Items --- */
+        .menu-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+            padding: 8px;
+            border-radius: 10px;
+            transition: background 0.3s;
+        }
+
+        .menu-item:hover {
+            background: rgba(212, 175, 55, 0.1);
+        }
+
+        .item-name {
+            font-size: 1.2rem;
+            font-weight: 400;
+        }
+
+        .item-price {
+            font-size: 1.3rem;
+            color: var(--refresh-green);
+            font-weight: 700;
+            font-family: 'Arial', sans-serif;
+            white-space: nowrap;
+        }
+
+        /* --- Footer --- */
+        .footer {
+            text-align: center;
+            margin-top: 60px;
+            font-size: 1.5rem;
+            color: var(--accent-gold);
+            opacity: 0.8;
+        }
+
+        @media (max-width: 600px) {
+            .brand-name { font-size: 2.5rem; }
+            .item-name { font-size: 1.1rem; }
+            .item-price { font-size: 1.1rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="menu-header">
+        <h1 class="brand-name">LyFa</h1>
+        <div class="brand-tagline">REFRESH CAFE</div>
+    </div>
+
+    <div class="menu-grid">
+        
+        <div class="category-card">
+            <div class="category-title">☕ ប្រភេទក្ដៅ</div>
+            <ul class="menu-list">
+                <li class="menu-item"><span class="item-name">កាហ្វេទឹកដោះគោក្ដៅ</span><span class="item-price">8,000៛</span></li>
+                <li class="menu-item"><span class="item-name">ឡាតេក្ដៅ</span><span class="item-price">8,000៛</span></li>
+                <li class="menu-item"><span class="item-name">កាពូឈីណូក្ដៅ</span><span class="item-price">8,000៛</span></li>
+                <li class="menu-item"><span class="item-name">កាហ្វេខ្មៅក្ដៅ</span><span class="item-price">8,000៛</span></li>
+                <li class="menu-item"><span class="item-name">ម៉ូកាក្ដៅ</span><span class="item-price">8,000៛</span></li>
+                <li class="menu-item"><span class="item-name">ម៉ាឆាក្ដៅ</span><span class="item-price">8,000៛</span></li>
+                <li class="menu-item"><span class="item-name">សូកូឡាក្ដៅ</span><span class="item-price">8,000៛</span></li>
+            </ul>
+        </div>
+
+        <div class="category-card">
+            <div class="category-title">🧊 ប្រភេទត្រជាក់</div>
+            <ul class="menu-list">
+                <li class="menu-item"><span class="item-name">កាហ្វេទឹកដោះគោ</span><span class="item-price">8,000៛</span></li>
+                <li class="menu-item"><span class="item-name">អាយឡាតេ</span><span class="item-price">8,000៛</span></li>
+                <li class="menu-item"><span class="item-name">កាហ្វេខ្មៅ</span><span class="item-price">8,000៛</span></li>
+                <li class="menu-item"><span class="item-name">អាយម៉ូកា</span><span class="item-price">8,000៛</span></li>
+                <li class="menu-item"><span class="item-name">អាយកាពូឈីណូ</span><span class="item-price">8,000៛</span></li>
+                <li class="menu-item"><span class="item-name">អាយសូកូឡា</span><span class="item-price">8,000៛</span></li>
+                <li class="menu-item"><span class="item-name">ម៉ាឆាឡាតេ</span><span class="item-price">8,000៛</span></li>
+            </ul>
+        </div>
+
+        <div class="category-card">
+            <div class="category-title">🍹 ប្រភេទសូដា</div>
+            <ul class="menu-list">
+                <li class="menu-item"><span class="item-name">ស្ត្រប៊ែរីសូដា</span><span class="item-price">8,000៛</span></li>
+                <li class="menu-item"><span class="item-name">ប៊្លូប៊ែរីសូដា</span><span class="item-price">8,000៛</span></li>
+                <li class="menu-item"><span class="item-name">គីវីសូដា</span><span class="item-price">8,000៛</span></li>
+                <li class="menu-item"><span class="item-name">តែក្រូច</span><span class="item-price">8,000៛</span></li>
+            </ul>
+        </div>
+
+        <div class="category-card">
+            <div class="category-title">🥛 ប្រភេទទឹកដោះគោ</div>
+            <ul class="menu-list">
+                <li class="menu-item"><span class="item-name">ស្ត្រប៊ែរីទឹកដោះគោ</span><span class="item-price">8,000៛</span></li>
+                <li class="menu-item"><span class="item-name">ប៊្លូប៊ែរីទឹកដោះគោ</span><span class="item-price">8,000៛</span></li>
+                <li class="menu-item"><span class="item-name">គីវីទឹកដោះគោ</span><span class="item-price">8,000៛</span></li>
+            </ul>
+        </div>
+
+        <div class="category-card">
+            <div class="category-title">🍃 ប្រភេទតែ</div>
+            <ul class="menu-list">
+                <li class="menu-item"><span class="item-name">តែគុជគ្រប់មុខ</span><span class="item-price">8,000៛</span></li>
+                <li class="menu-item"><span class="item-name">តែគុជ</span><span class="item-price">8,000៛</span></li>
+                <li class="menu-item"><span class="item-name">តែគុជប្រោនស៊ូហ្គ័រ</span><span class="item-price">8,000៛</span></li>
+                
+                <li class="menu-item"><span class="item-name">តែបៃតងទឹកដោះគោ</span><span class="item-price">8,000៛</span></li>
+                <li class="menu-item"><span class="item-name">តែក្រហមទឹកដោះគោ</span><span class="item-price">8,000៛</span></li>
+            </ul>
+        </div>
+
+        <div class="category-card">
+            <div class="category-title">🥤 ប្រភេទក្រឡុក</div>
+            <ul class="menu-list">
+                <li class="menu-item"><span class="item-name">ស្ត្រប៊ែរីក្រឡុក</span><span class="item-price">8,000៛</span></li>
+                <li class="menu-item"><span class="item-name">ប៊្លូប៊ែរីក្រឡុក</span><span class="item-price">8,000៛</span></li>
+                <li class="menu-item"><span class="item-name">គីវីក្រឡុក</span><span class="item-price">8,000៛</span></li>
+                <li class="menu-item"><span class="item-name">តែបៃតងក្រឡុក</span><span class="item-price">8,000៛</span></li>
+                <li class="menu-item"><span class="item-name">កាហ្វេទឹកដោះគោក្រឡុក</span><span class="item-price">8,000៛</span></li>
+                <li class="menu-item"><span class="item-name">ម៉ូកាក្រឡុក</span><span class="item-price">8,000៛</span></li>
+                <li class="menu-item"><span class="item-name">សូកូឡាក្រឡុក</span><span class="item-price">8,000៛</span></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <p>LyFa Refresh Cafe | ស្រស់ស្រាយរាល់ថ្ងៃ</p>
+    </div>
+</div>
+
+</body>
+</html>
